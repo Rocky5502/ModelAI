@@ -1,0 +1,20 @@
+{
+  "dataset": "scikit-learn handwritten digits (8x8 images)",
+  "source": "sklearn.datasets.load_digits",
+  "seed": 27,
+  "task": "10-class classification",
+  "splits": {
+    "train": 718,
+    "calibration": 539,
+    "test": 540
+  },
+  "model": {
+    "type": "RandomForestClassifier",
+    "n_estimators": 80,
+    "max_depth": 8,
+    "min_samples_leaf": 2,
+    "random_state": 27
+  },
+  "design_note": "The model is intentionally left naturally underconfident; students discover this rather than being told the direction of miscalibration.",
+  "regeneration": "python scripts/generate_data.py"
+}

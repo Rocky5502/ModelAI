@@ -1,0 +1,20 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  reference-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install -r anonymous_submission/Anonymous-KnowWhenNotToAnswer/requirements.txt
+      - name: Generate deterministic data
+        run: python anonymous_submission/Anonymous-KnowWhenNotToAnswer/scripts/generate_data.py
+      - name: Validate package
+        run: python anonymous_submission/Anonymous-KnowWhenNotToAnswer/scripts/validate_package.py
