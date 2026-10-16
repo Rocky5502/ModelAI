@@ -2,7 +2,7 @@
 
 Status: study design only, 16 October 2026. No participant data and no SEET results have been collected or claimed.
 
-Working title: **Beyond Correct Code: Teaching Verification Literacy with Uncertainty-Aware AI Feedback**
+Working title: **Beyond Correct Code: Understanding Verification Literacy with Uncertainty-Aware AI Feedback**
 
 ## Scientific focus
 Code-generation performance is NOT a measure of learning. Study whether evidence-aware AI feedback improves independent software-engineering verification skills on plausible but wrong AI-generated patches.
@@ -41,3 +41,10 @@ Without ethical permission, participants, measured outcomes and validation, DO N
 
 ## Paper format
 IEEEtran 10pt conference, 10 pages text + up to 2 references, double-anonymous; data availability statement and verified bibliography mandatory.
+
+## Literature-grounded revision — October 16, 2026
+The research question is **not** whether AI plus tests is a new tool. TraceMate (VL/HCC 2025), CREF (ISSTA 2024), and ProgFeed (PMLR 2026) already address important parts of that design space. The distinct *hypothesis* is that requiring learners to produce and justify diagnostic counterexamples improves subsequent independent, no-AI verification of both plausible wrong code and unfamiliar correct code. The hypothesis is falsifiable through a participant-randomized A/B/C comparison and blinded 0–12 transfer rubric. Do not claim novelty for ordinary hints, testing, or answer withholding alone.
+
+Five ICSE SEET criteria: Relevance—software-engineering verification skills; Significance—difference between assisted completion and unassisted critique; Soundness—ethics-approved trial, blinded rating, preregistered primary contrast; Verifiability—public exemplar and locked method; Presentation—clear educational mechanism and evidence boundaries. Current blockers: *no approved human experiment or observed transfer outcomes*. Technical tests are not evidence of instructional efficacy.
+
+The anonymous IEEE review manuscript and participant records remain **outside public GitHub**. Reference sources: https://proceedings.mlr.press/v339/heickal26a.html ; https://doi.org/10.1109/VL-HCC65237.2025.00035 ; https://doi.org/10.1016/j.caeai.2025.100537 .
