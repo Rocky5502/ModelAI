@@ -26,3 +26,11 @@ Evidence-first versus **test-aware** feedback on valid diagnostic witness@3, wit
 Nearest relevant literature: [CREF (ISSTA 2024)](https://2024.issta.org/details/issta-2024-papers/71/CREF-An-LLM-based-Conversational-Software-Repair-Framework-for-Programming-Tutors), [TraceMate (VL/HCC 2025)](https://conf.researchr.org/details/vlhcc-2025/vlhcc-2025-research-papers/26/TraceMate-Collaborating-with-AI-in-Test-Driven-Programming), and [ProgFeed (PMLR 2026)](https://proceedings.mlr.press/v339/heickal26a.html).
 
 **Publication gate:** Full SEET Research Paper soundness/significance cannot be judged satisfactory on this technical pilot without observed, paired model-level outcomes and stronger independent evaluations.
+
+## Stage 5 literature and presentation audit — October 17, 2026
+
+A new anonymous IEEE manuscript revision (kept outside this public repository) improves the closest-prior-art analysis with the 2025 TOCE automated programming-feedback survey (Kumar et al., DOI 10.1145/3764593) and Direct Repair Optimization (Koutcheme et al., BEA 2025, DOI 10.18653/v1/2025.bea-1.41). It adds a contract/diagnostic-witness motivating example, repairs the four-arm workflow figure, and replaces a potentially overlapping prior-journal numerical table with an evidence-provenance classification. The separate author-only archival results remain available for context and are NOT SEET feedback observations.
+
+The experimentally coherent primary external matrix is **20 unique MBPP source tasks × 2 candidate states × 4 modes = 160 prompts per verified model/trial**, not 160 executed model responses. Secondary four-arm evaluation of 96 held-out synthetic artifact mirrors would require 384 prompts per model/trial and is separate from the legacy three-arm synthetic export. All 23 unit tests and the frozen-source checks passed in the Stage 5 quick audit. A full slow Java/Python cold rerun did not finish in this session; no new cross-language full-run success is claimed. The paper compiles in IEEEtran 10pt to **10 main pages + 1 reference page** with no overfull boxes or unresolved citations.
+
+**Important:** model feedback responses observed = **zero**. No human study, educational learning improvement, or evidenced evidence-first model superiority is claimed. The anonymous manuscript itself is not exposed via this author-identifiable branch.
