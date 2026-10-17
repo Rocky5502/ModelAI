@@ -1,26 +1,28 @@
-# ICSE 2027 SEET — Verification-Supporting AI Feedback Research
+# ICSE 2027 SEET — Stage 3 Scientific Status (2026-10-17)
 
-**Working title:** *Beyond Correct Code: Understanding Verification Literacy with Uncertainty-Aware AI Feedback*
+**Locked title:** Beyond Correct Code: Understanding Verification Literacy with Uncertainty-Aware AI Feedback.
 
-**Current evidence boundary (16 October 2026):** Human-free, fully executable **feedback-quality benchmark** and deterministic technical pilot. No human recruitment or participant study is needed. No observed human learning gains or model-comparison outcomes are claimed.
+The human-free project is now a technical audit and four-arm experimental design; it does **NOT** contain measured LLM-feedback superiority or learner outcomes. The central claim is limited to machine-verifiable evidence properties of feedback. This branch keeps a status summary only; the anonymous IEEE manuscript is intentionally not committed to an identity-linked repository.
 
-## Scientific positioning
-The title names *verification literacy* as an educational target, but the directly measured unit is the **AI-produced feedback artifact**. Machine-verifiable questions include: Are proposed expected outputs specification-correct? Do tests expose a real defect? Does the verdict mistakenly accept defective code or reject correct code? Does the model defer when uncertain? These technical outcomes **cannot establish changes in student skills**.
+## Completed and independently rechecked
 
-## Human-free study
-* RQ1: Can feedback quality be automatically audited with executable reference semantics and balanced correct/defective controls?
-* RQ2: Do evidence-first feedback instructions improve valid diagnostic evidence versus answer-first and explanation-first prompting on paired tasks? **LLM executions pending.**
-* RQ3: Are results robust across programming languages, mutation families, limited test budgets, and parameter changes? **LLM executions pending.**
+- The original synthetic benchmark reproduces: 128 mirrored Python/Java code artifacts from 32 specifications and eight fault families; 5,248 Java–Python oracle comparisons, 64 Java snippet compilations, seven original test cases.
+- A distinct developer-curated technical feasibility slice uses **20 unique source tasks** from Google Research's CC-BY-4.0 MBPP sanitized set, 20 correct source programs, 20 deliberately mutated candidates and 60 published tests. All 20 correct originals passed; each of 20 selected mutants was detected by a published test. These were *selected for detectability*, not representative of independent errors.
+- Stage 3 adds a strong **test-aware** comparator to answer-first, explanation-first and evidence-first arms: **160 masked prompts** = 20 source tasks × two states × four modes.
+- Stage 3 adds a localhost-only inference runner, a complete 160-cell fail-closed ledger, grounded-versus-unsupported verdict separation, task-grouped paired analysis, and 16 passing external-tier unit tests. Combined with seven original tests, **23/23 automated tests passed**.
+- The anonymous IEEE manuscript compiled to **10 pages of main text + 1 page of references**, inside the SEET 10+2 bound.
 
-## Observed deterministic technical pilot
-The internally checked task bank consists of eight semantic defect families, four seeded parameter variations, two programming languages (Python and Java), and paired correct/defective candidates: **128 artifacts**, including **64 correct controls** and **64 mutants**. The bounded domain is the 41 integers from -20 through 20.
+## Still NOT RUN / blocked
 
-Cross-implementation checking completed **5,248 Java-runner/Python-reference observations**; **64 rendered Java candidate snippets compiled**; generated Python sources were checked over all bounded inputs. At three probes, the held-out deterministic methods exposed: repeated-zero **14/48**, seeded uniform **32/48**, specification-boundary heuristic **38/48**, and a **privileged** hidden-oracle upper bound **48/48** mutant mirrors. The boundary heuristic failed all six absolute-distance mutant mirrors, demonstrating an important negative case. These values are **test-harness/probe-selection results only**, not LLM feedback, teaching effectiveness, or independent statistical samples across mirrored languages.
+- **0 actual LLM feedback responses have been collected in this session.** No local model server or model weights were available inside the ChatGPT working container. This does not imply that models are unavailable on the user's separate workstation.
+- No student participants, no human annotation, no classroom study, and no measured learning outcomes. None are required for the computational protocol.
+- 160 *planned* prompts are not 160 *observed* responses. No model claim, confidence interval, significance result or educational efficacy conclusion is reported.
+- The 20-item MBPP feasibility slice is public, manually selected and evaluated using three published tests per task; stronger source-independent and oracle-validated confirmatory tasks would be needed for generalization.
 
-## Ethical, reproducibility and anonymity boundaries
-This independent benchmark needs no participants, recruitment, questionnaires, human annotations, classroom access, or human-subject study. The remaining experiment uses purely automated model prompts, reference oracles, and measured outputs. LLM comparisons remain unexecuted until actual model access is provisioned. This public status page does not publish a reviewer PDF, submission link, or identifying manuscript metadata. The anonymous manuscript and full controlled benchmark source are packaged separately for submission.
+## Primary future comparison
 
-Nearest comparisons that must be acknowledged: CREF/TutorCode (ISSTA 2024), TraceMate (VL/HCC 2025), and ProgFeed (PMLR 2026). AI plus tests is not itself the claimed innovation. No GreenUTest components or results are used.
+Evidence-first versus **test-aware** feedback on valid diagnostic witness@3, with matched task/model/budget and correct-code false rejection, defective-code false acceptance, grounded rejection, deferral, latency and token cost reported jointly. Unit of independence: original task ID. The full Stage 3 source, run receipts and anonymous paper remain in the locally generated Overleaf/artifact ZIP rather than in this author-identifying public branch.
 
-## Current acceptance-critical work
-Run controlled, resource-bounded model comparisons and commit **actual** machine-verifiable output records before claiming RQ2/RQ3 effects. Otherwise, the package remains a technical benchmark/pilot, and a full Research Paper faces substantial soundness/significance risk.
+Nearest relevant literature: [CREF (ISSTA 2024)](https://2024.issta.org/details/issta-2024-papers/71/CREF-An-LLM-based-Conversational-Software-Repair-Framework-for-Programming-Tutors), [TraceMate (VL/HCC 2025)](https://conf.researchr.org/details/vlhcc-2025/vlhcc-2025-research-papers/26/TraceMate-Collaborating-with-AI-in-Test-Driven-Programming), and [ProgFeed (PMLR 2026)](https://proceedings.mlr.press/v339/heickal26a.html).
+
+**Publication gate:** Full SEET Research Paper soundness/significance cannot be judged satisfactory on this technical pilot without observed, paired model-level outcomes and stronger independent evaluations.
