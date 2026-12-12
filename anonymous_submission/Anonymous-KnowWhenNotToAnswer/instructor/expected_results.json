@@ -1,8 +1,0 @@
-{
-  "best_temperature": 0.3125324859459335,
-  "raw_test": {"accuracy": 0.9685185185185186, "mean_confidence": 0.6809253982613571, "ece_10": 0.2875931202571614, "nll": 0.4502138998951923, "brier": 0.17878438122047324},
-  "calibrated_test": {"accuracy": 0.9685185185185186, "mean_confidence": 0.9488194263665483, "ece_10": 0.025458867640099834, "nll": 0.10552418476120456, "brier": 0.050965938923989755},
-  "cost_model": {"correct_reward": 1.0, "wrong_cost": 9.0, "abstain_cost": 0.5, "bayes_confidence_threshold": 0.85},
-  "raw_test_at_0.85": {"coverage": 0.2537037037037037, "selective_risk": 0.0, "utility_per_case": -0.11944444444444445, "accepted": 137},
-  "calibrated_test_at_0.85": {"coverage": 0.8888888888888888, "selective_risk": 0.004166666666666652, "utility_per_case": 0.7962962962962963, "accepted": 480}
-}

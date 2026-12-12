@@ -1,0 +1,50 @@
+{
+  "source": "Frozen camera-ready archive, reference values rounded where indicated",
+  "random_forest": {
+    "temperature": 0.3133114957810666,
+    "raw": {
+      "accuracy": 0.9685185185185186,
+      "mean_confidence": 0.6809253982618517,
+      "ece_10": 0.28759312025666667,
+      "brier": 0.17878438121783785,
+      "nll": 0.4502138998902671,
+      "coverage": 0.2537037037037037,
+      "selective_risk": 0,
+      "utility_per_case": -0.11944444444444445
+    },
+    "calibrated": {
+      "accuracy": 0.9685185185185186,
+      "mean_confidence": 0.9486241184504007,
+      "ece_10": 0.025634413962141674,
+      "brier": 0.050998018709489265,
+      "nll": 0.10566313169084846,
+      "coverage": 0.8888888888888888,
+      "selective_risk": 0.004166666666666667,
+      "utility_per_case": 0.7962962962962963
+    }
+  },
+  "logistic_regression": {
+    "temperature": 2.239972433212457,
+    "raw": {
+      "accuracy": 0.95,
+      "mean_confidence": 0.9802989077924075,
+      "ece_10": 0.03029890779240734,
+      "brier": 0.07720675054854362,
+      "nll": 0.17362273875320017,
+      "coverage": 0.9462962962962963,
+      "selective_risk": 0.019569471624266144,
+      "utility_per_case": 0.7342592592592593
+    },
+    "calibrated": {
+      "accuracy": 0.95,
+      "mean_confidence": 0.944566525267022,
+      "ece_10": 0.018288957900619063,
+      "brier": 0.06707538622178073,
+      "nll": 0.13576901297314592,
+      "coverage": 0.8870370370370371,
+      "selective_risk": 0.0041753653444676405,
+      "utility_per_case": 0.7935185185185185
+    }
+  },
+  "threshold": 0.85
+}
