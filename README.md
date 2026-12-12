@@ -1,6 +1,8 @@
 # Know When Not to Answer: Calibrating AI for Selective Prediction
 
-**Chandan Kumar Sah · Beihang University**
+**Chandan Kumar Sah · Beihang University** · [ORCID: 0009-0002-4017-7970](https://orcid.org/0009-0002-4017-7970)
+
+[Assignment abstract and LaTeX source](paper/README.md) · [Plain-text abstract](paper/abstract.txt)
 
 Accepted Model AI Assignment, 17th Symposium on Educational Advances in Artificial Intelligence (EAAI-27), co-located with AAAI-27, Montréal, Canada.
 
