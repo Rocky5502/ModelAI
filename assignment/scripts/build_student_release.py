@@ -12,5 +12,6 @@ with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED) as z:
                 z.write(fp,fp.relative_to(ROOT))
     for name in ['requirements.txt','tests/test_student.py','LICENSE_NOTES.md','REFERENCES.md']:
         z.write(ROOT/name,name)
+    z.write(ROOT.parent/'LICENSE','LICENSE')
     z.writestr('README.md','Install requirements.txt, open student/assignment.md and student/assignment_starter.ipynb, implement student/student_code.py, then run python -m pytest -q tests/test_student.py. Data are included.\n')
 print('built',out)

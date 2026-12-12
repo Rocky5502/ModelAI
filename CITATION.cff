@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or teaching assignment, please cite this repository and the associated EAAI-27 assignment. Update the citation with official publication details when available."
+type: software
+title: "Know When Not to Answer: Calibrating AI for Selective Prediction"
+authors:
+  - family-names: Sah
+    given-names: Chandan Kumar
+    affiliation: Beihang University
+    orcid: "https://orcid.org/0009-0002-4017-7970"
+repository-code: "https://github.com/Rocky5502/ModelAI"
+url: "https://github.com/Rocky5502/ModelAI"
+license: MIT
+abstract: "A CPU-only educational laboratory on confidence calibration, selective prediction, and cost-sensitive decisions, accepted as an EAAI-27 Model AI Assignment."
+keywords:
+  - Confidence Calibration
+  - Selective Prediction
+  - Uncertainty Quantification
+  - AI Education

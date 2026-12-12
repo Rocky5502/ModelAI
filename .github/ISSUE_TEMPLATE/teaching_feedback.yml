@@ -1,0 +1,11 @@
+name: Teaching feedback
+description: Suggest improvements to the laboratory or instructor materials
+title: "[Teaching] "
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Teaching context and feedback
+      description: Identify the relevant task and suggested improvement. Do not include identifiable student information.
+    validations:
+      required: true

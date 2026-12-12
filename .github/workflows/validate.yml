@@ -16,12 +16,31 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      - run: python -m pip install -r requirements.txt -r requirements-reproducibility.txt
-      - run: python scripts/prepare_data.py
-      - run: python scripts/validate_package.py
-      - run: python scripts/reproduce_results.py
-      - run: python scripts/build_student_release.py
+      - name: Install pinned numerical environment
+        run: python -m pip install -r requirements.txt -r requirements-reproducibility.txt
+      - name: Prepare data
+        run: python scripts/prepare_data.py
+      - name: Validate reference implementation
+        run: python scripts/validate_package.py
+      - name: Reproduce results
+        run: python scripts/reproduce_results.py
+      - name: Execute notebook in instructor mode
+        run: python scripts/check_notebook.py
+      - name: Build student-only archive
+        run: python scripts/build_student_release.py
+      - name: Verify archive contents
+        run: |
+          python - <<'PY'
+          import zipfile
+          with zipfile.ZipFile('../student_release.zip') as z:
+              names = set(z.namelist())
+              assert z.testzip() is None
+              assert {'LICENSE', 'LICENSE_NOTES.md', 'student/assignment_starter.ipynb', 'student/student_code.py', 'data/predictions.csv', 'data/comparison_predictions.csv'} <= names
+              assert not any(n.startswith('instructor/') or n.endswith('reference_solution.py') for n in names)
+              print('PASS: student archive integrity and license inclusion')
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: student-release
           path: student_release.zip
+          if-no-files-found: error
